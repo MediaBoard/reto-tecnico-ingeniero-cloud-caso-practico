@@ -3,9 +3,9 @@
 Este repositorio contiene la documentación y el diseño del caso práctico de arquitectura en la nube.
 
 ## 📁 Archivos incluidos
-- [`docs/teoria.pdf`](docs/teoria.pdf) → Documento teórico o caso práctico en formato PDF.
-- [`Diagrama Arquitectura App.drawio`](diagrams/arquitectura.png) → Diagrama final de arquitectura.
-- [`Diagrama Arquitectura App.drawio`](diagrams/arquitectura.drawio) → Archivo editable (Diagrams.net).
+- [`docs/Teoria.pdf`](docs/Teoria.pdf) → Documento teórico o caso práctico en formato PDF.
+- [`diagrams/Diagrama.png`](diagrams/Diagrama.png) → Diagrama final de arquitectura.
+- [`diagrams/Diagrama.drawio`](diagrams/Diagrama.drawio) → Archivo editable (Diagrams.net).
 
 ## ☁️ Descripción de la arquitectura
 La solución utiliza servicios serverless de **AWS**:
