@@ -4,8 +4,8 @@ Este repositorio contiene la documentación y el diseño del caso práctico de a
 
 ## 📁 Archivos incluidos
 - [`docs/teoria.pdf`](docs/teoria.pdf) → Documento teórico o caso práctico en formato PDF.
-- [`diagrams/arquitectura.png`](diagrams/arquitectura.png) → Diagrama final de arquitectura.
-- [`diagrams/arquitectura.drawio`](diagrams/arquitectura.drawio) → Archivo editable (Diagrams.net).
+- [`Diagrama Arquitectura App.drawio`](diagrams/arquitectura.png) → Diagrama final de arquitectura.
+- [`Diagrama Arquitectura App.drawio`](diagrams/arquitectura.drawio) → Archivo editable (Diagrams.net).
 
 ## ☁️ Descripción de la arquitectura
 La solución utiliza servicios serverless de **AWS**:
